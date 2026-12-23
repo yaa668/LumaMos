@@ -1,0 +1,102 @@
+name: LumaMos macOS
+on:
+  push:
+    branches: [develop, main]
+    paths-ignore: ['**.md']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Inspect source and parse Swift
+        run: |
+          python3 scripts/qa/offline.py
+          bash scripts/qa/lint-logi-boundary.sh
+          swiftc --version
+          find Mos MosTests MosOnboardingExtras -name '*.swift' -print0 | xargs -0 swiftc -frontend -parse
+  validate:
+    runs-on: macos-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Xcode and offline checks
+        run: |
+          xcode=$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)
+          export DEVELOPER_DIR="$xcode/Contents/Developer"
+          echo "DEVELOPER_DIR=$DEVELOPER_DIR" >> "$GITHUB_ENV"
+          xcodebuild -version
+          python3 scripts/qa/offline.py
+          bash scripts/qa/lint-logi-boundary.sh
+          plutil -lint Mos/Info.plist
+          plutil -lint Mos.xcodeproj/project.pbxproj
+      - name: Build and run tests on a clean macOS runner
+        run: |
+          set -eo pipefail
+          xcodebuild -project Mos.xcodeproj -scheme Debug -configuration Debug -destination 'platform=macOS' -derivedDataPath "$RUNNER_TEMP/dd" -testPlan Debug CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= test > "$RUNNER_TEMP/test.log" 2>&1 || {
+            grep -E 'error:|failed|Testing cancelled|Test Case .*failed' "$RUNNER_TEMP/test.log" | head -100 || true
+            tail -40 "$RUNNER_TEMP/test.log"
+            exit 1
+          }
+          tail -20 "$RUNNER_TEMP/test.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-log
+          path: ${{ runner.temp }}/test.log
+      - name: Build Universal 2 release
+        if: success() || failure()
+        run: |
+          set -eo pipefail
+          xcodebuild -project Mos.xcodeproj -scheme Debug -configuration Release -destination 'generic/platform=macOS' -derivedDataPath "$RUNNER_TEMP/dd" CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= ONLY_ACTIVE_ARCH=NO ARCHS="arm64 x86_64" build > "$RUNNER_TEMP/build.log" 2>&1 || {
+            grep -E 'error:|failed' "$RUNNER_TEMP/build.log" | head -60 || true
+            tail -20 "$RUNNER_TEMP/build.log"
+            exit 1
+          }
+          tail -5 "$RUNNER_TEMP/build.log"
+          bash scripts/package.sh "$RUNNER_TEMP/dd"
+          bash scripts/qa/startup.sh "$RUNNER_TEMP/dd"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-log
+          path: |
+            ${{ runner.temp }}/build.log
+            ${{ runner.temp }}/start-*.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LumaMos-1.0.0
+          path: dist/*
+          if-no-files-found: error
+  publish:
+    needs: [source, validate]
+    if: github.ref == 'refs/heads/main' && github.repository == 'yaa668/LumaMos' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: LumaMos-1.0.0
+          path: dist
+      - name: Publish verified 1.0.0 assets only once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          (cd dist && sha256sum -c SHA256SUMS.txt)
+          if gh release view v1.0.0 >/dev/null 2>&1; then
+            echo 'Release exists. Keeping the original assets.'
+            exit 0
+          fi
+          test "$(gh api repos/$GITHUB_REPOSITORY/commits/main --jq .sha)" = "$GITHUB_SHA"
+          gh release create v1.0.0 --target "$GITHUB_SHA" --title '流光鼠标 LumaMos 1.0.0' --notes-file RELEASE.md dist/LumaMos-1.0.0.dmg dist/LumaMos.icns dist/LumaMos-1024.png dist/SHA256SUMS.txt
