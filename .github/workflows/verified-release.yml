@@ -11,6 +11,37 @@ concurrency:
   group: release-1-0-0
   cancel-in-progress: false
 jobs:
+  retry-unassigned:
+    if: >-
+      github.repository == 'yaa668/LumaMos' && github.event_name == 'workflow_run' &&
+      github.event.workflow_run.id == 51237987625 &&
+      github.event.workflow_run.conclusion == 'failure' &&
+      github.event.workflow_run.run_attempt < 4
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: read
+      actions: write
+      checks: read
+    steps:
+      - name: Retry only if GitHub never allocated a Mac
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          repo="repos/$GITHUB_REPOSITORY"
+          url="$repo/actions/runs/51237987625"
+          test "$(gh api "$repo/commits/develop" --jq .sha)" = "56e6e96061c9bcc772c9b7bcc03dd21223e8b261"
+          gh api "$url" | jq -e '.head_sha == "8fd2672078f98f700c33672c3087240f4b9b85ef" and .run_attempt < 4 and .conclusion == "failure"'
+          for id in 51234611187 51237764395; do
+            if gh api "$repo/actions/runs/$id" | jq -e '.status != "completed" or .conclusion == "success"'; then exit 0; fi
+          done
+          if gh api "$repo/releases" --jq '.[].tag_name' | grep -Fxq v1.0.0; then exit 0; fi
+          job=$(gh api "$url/jobs" --jq '.jobs[] | select(.name=="validate" and .conclusion=="cancelled" and (.steps|length)==0 and (.runner_id // 0)==0) | .id')
+          if [[ -z "$job" ]]; then exit 0; fi
+          if gh api "$repo/check-runs/$job/annotations" --jq '.[].message' | grep -Fiq 'not acquired by Runner'; then
+            gh api -X POST "$url/rerun-failed-jobs"
+          fi
   promote:
     if: >-
       github.repository == 'yaa668/LumaMos' && github.ref == 'refs/heads/main' &&
