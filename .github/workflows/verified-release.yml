@@ -1,8 +1,8 @@
 name: Publish tested LumaMos 1.0.0
 on:
   workflow_run:
-    workflows: ['LumaMos macOS', 'LumaMos Universal 2 (Intel host)']
-    branches: [develop, ci/macos-intel]
+    workflows: ['LumaMos macOS', 'LumaMos Universal 2 (Intel host)', 'LumaMos Universal 2 (Sequoia)']
+    branches: [develop, ci/macos-intel, ci/sequoia]
     types: [completed]
   workflow_dispatch:
 permissions:
@@ -15,7 +15,7 @@ jobs:
     if: >-
       github.repository == 'yaa668/LumaMos' && github.ref == 'refs/heads/main' &&
       (github.event_name == 'workflow_dispatch' ||
-       ((github.event.workflow_run.id == 51234611187 || github.event.workflow_run.id == 51237764395) &&
+       ((github.event.workflow_run.id == 51234611187 || github.event.workflow_run.id == 51237764395 || github.event.workflow_run.id == 51237987625) &&
         github.event.workflow_run.conclusion == 'success'))
     runs-on: ubuntu-latest
     permissions:
@@ -36,6 +36,9 @@ jobs:
           if [[ "$RUN" == "51237764395" ]]; then
             BUILD_SHA=0329e947113a3c79fc2f712fd353d1414914a91b
             BUILD_BRANCH=ci/macos-intel
+          elif [[ "$RUN" == "51237987625" ]]; then
+            BUILD_SHA=8fd2672078f98f700c33672c3087240f4b9b85ef
+            BUILD_BRANCH=ci/sequoia
           else
             BUILD_SHA="$CANDIDATE"
             BUILD_BRANCH=develop
