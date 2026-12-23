@@ -1,18 +1,21 @@
 name: Publish tested LumaMos 1.0.0
 on:
   workflow_run:
-    workflows: [LumaMos macOS]
-    branches: [develop]
+    workflows: ['LumaMos macOS', 'LumaMos Universal 2 (Intel host)']
+    branches: [develop, ci/macos-intel]
     types: [completed]
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: release-1-0-0
+  cancel-in-progress: false
 jobs:
   promote:
     if: >-
       github.repository == 'yaa668/LumaMos' && github.ref == 'refs/heads/main' &&
       (github.event_name == 'workflow_dispatch' ||
-       (github.event.workflow_run.id == 51234611187 &&
+       ((github.event.workflow_run.id == 51234611187 || github.event.workflow_run.id == 51237764395) &&
         github.event.workflow_run.conclusion == 'success'))
     runs-on: ubuntu-latest
     permissions:
@@ -21,7 +24,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       CANDIDATE: 56e6e96061c9bcc772c9b7bcc03dd21223e8b261
-      RUN: '51234611187'
+      RUN: ${{ github.event.workflow_run.id || '51237764395' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -30,9 +33,16 @@ jobs:
         run: |
           set -euo pipefail
           test "$(git rev-parse origin/develop)" = "$CANDIDATE"
-          test "$(git rev-parse origin/main)" = "$GITHUB_SHA"
+          if [[ "$RUN" == "51237764395" ]]; then
+            BUILD_SHA=0329e947113a3c79fc2f712fd353d1414914a91b
+            BUILD_BRANCH=ci/macos-intel
+          else
+            BUILD_SHA="$CANDIDATE"
+            BUILD_BRANCH=develop
+          fi
+          git diff --exit-code "$CANDIDATE" "$BUILD_SHA" -- . ':(exclude).github/workflows/build.yml'
           gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN" |
-            jq -e --arg sha "$CANDIDATE" '.head_sha == $sha and .head_branch == "develop" and .event == "push" and .conclusion == "success" and .path == ".github/workflows/build.yml"'
+            jq -e --arg sha "$BUILD_SHA" --arg branch "$BUILD_BRANCH" '.head_sha == $sha and .head_branch == $branch and .event == "push" and .conclusion == "success" and .path == ".github/workflows/build.yml"'
           gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN/jobs" |
             jq -e '[.jobs[] | select(.conclusion=="success") | .name] | sort == ["source","validate"]'
           gh run download "$RUN" -n LumaMos-1.0.0 -D "$RUNNER_TEMP/verified"
@@ -44,6 +54,8 @@ jobs:
       - name: Merge only the tested revision and publish its original binaries
         run: |
           set -euo pipefail
+          if gh release view v1.0.0 >/dev/null 2>&1; then exit 0; fi
+          test "$(git rev-parse origin/main)" = "$GITHUB_SHA"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if ! git merge-base --is-ancestor "$CANDIDATE" HEAD; then
@@ -58,6 +70,7 @@ jobs:
             gh release create v1.0.0 --target "$CANDIDATE" --title '流光鼠标 LumaMos 1.0.0' --notes-file RELEASE.md "$dir/LumaMos-1.0.0.dmg" "$dir/LumaMos.icns" "$dir/LumaMos-1024.png" "$dir/SHA256SUMS.txt"
           fi
           sed -i 's/^- \[ \] 工程检查/- [x] 工程检查/;s/^- \[ \] 核对产物/- [x] 核对产物/' PROGRESS.md
+          printf '\n通过验证的构建记录 https://github.com/yaa668/LumaMos/actions/runs/%s\n' "$RUN" >> PROGRESS.md
           git add PROGRESS.md
           if ! git diff --cached --quiet; then
             git commit -m "docs: record tested release 1.0.0"
