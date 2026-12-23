@@ -1,9 +1,18 @@
-### 1.0.0 首次发布的断点
+# LumaMos 1.0.0 · 构建与发布进度
 
-- [开发源码和说明](https://github.com/yaa668/LumaMos/tree/develop) · [原版快照](https://github.com/yaa668/LumaMos/tree/upstream-mos-4.4.1)
-- [源码检查与 macOS 构建 #4](https://github.com/yaa668/LumaMos/actions/runs/51234611187) 对应 56e6e96061c9bcc772c9b7bcc03dd21223e8b261。Swift 语法解析、源码和依赖检查已通过。
-- [发布工作流](https://github.com/yaa668/LumaMos/actions/workflows/verified-release.yml) 仅接受该次构建验证通过的安装包。首次发布直接复用该产物，确认开发分支未变、下载校验、合并、发布。无需保持对话在线。失败时从失败步骤继续，若修复改变提交，请同步核对提交和运行编号。
-- [安装与卸载](https://github.com/yaa668/LumaMos/blob/develop/INSTALL.md) · [验证范围](https://github.com/yaa668/LumaMos/blob/develop/VERIFICATION.md) · [正式版本](https://github.com/yaa668/LumaMos/releases)
+[开发源码](https://github.com/yaa668/LumaMos/tree/develop) · [原版快照](https://github.com/yaa668/LumaMos/tree/upstream-mos-4.4.1) · [发布记录](https://github.com/yaa668/LumaMos/releases)
+
+本次的应用源码为 [56e6e96](https://github.com/yaa668/LumaMos/commit/56e6e96061c9bcc772c9b7bcc03dd21223e8b261)。首次构建因 GitHub 的 ARM Mac 容量不足未分配到运行器。已重试并补充两种 Intel Mac 构建环境。三条任务的 Swift 语法检查、依赖、图标及源代码检查均已通过。点击下表查看实时执行状态。
+
+| macOS 构建环境 | GitHub Actions | 代码 |
+| --- | --- | --- |
+| Apple Silicon | [原任务与重试](https://github.com/yaa668/LumaMos/actions/runs/51234611187) | develop |
+| Intel · macOS 26 | [双架构构建](https://github.com/yaa668/LumaMos/actions/runs/51237764395) | ci/macos-intel |
+| Intel · macOS 15 | [双架构构建](https://github.com/yaa668/LumaMos/actions/runs/51237987625) | ci/sequoia |
+
+[首次发布流程](https://github.com/yaa668/LumaMos/actions/workflows/verified-release.yml) 会核对候选提交、运行编号、除构建配置外的全部文件、测试结果与安装包校验值。任一路通过后复用实际产物，合并并发布至 v1.0.0，已有版本不会重复上传。发布前以实际 Release 附件为准。
+
+如构建中断，请先检查以上任务的 validate 步骤。若没有运行器，重试失败任务。若编译或测试失败，请查看日志，修复后同步更新发布流程中允许的提交和运行编号。相关说明见 [安装与卸载](INSTALL.md) 和 [验证范围](VERIFICATION.md)。
 
 <img src="branding/LumaMos-1024.png" width="120" alt="流光鼠标极光蓝图标">
 
