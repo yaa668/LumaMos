@@ -16,14 +16,7 @@ final class WelcomeArtworkView: NSView {
     private var blueprintAxesLayer: CAShapeLayer?
     private var blueprintBoundsLayer: CAShapeLayer?
     private var blueprintGuidesLayer: CAShapeLayer?
-    private var blueLayers: [CAShapeLayer] = []
-    private var purpleLayers: [CAShapeLayer] = []
-    private var dotContainerLayer: CALayer?
-    private var dotDepthLayer: CAShapeLayer?
-    private var wireframeLayer: CALayer?
-    private var wireBlueLayer: CAShapeLayer?
-    private var wirePurpleLayer: CAShapeLayer?
-    private var wireDotLayer: CAShapeLayer?
+    private let brandIcon = CALayer()
 
     private var reduceMotion: Bool
     private var hasPlayedBirth = false
@@ -113,7 +106,7 @@ final class WelcomeArtworkView: NSView {
             height: Self.iconSize
         )
         let s = Self.iconSize / 512.0
-        let squircleRectInIcon = CGRect(x: 68 * s, y: (512 - 439) * s, width: 375 * s, height: 374 * s)
+        let squircleRectInIcon = CGRect(x: 53 * s, y: 53 * s, width: 406 * s, height: 406 * s)
         let squircleRect = squircleRectInIcon.offsetBy(dx: iconRect.minX, dy: iconRect.minY)
 
         CATransaction.begin()
@@ -281,7 +274,7 @@ final class WelcomeArtworkView: NSView {
         !vectorHostLayer.isHidden && vectorHostLayer.opacity > 0.5
     }
 
-    // MARK: - Pure Core Animation Vector Logo Construction (Measured from AppIcon)
+    // MARK: - LumaMos welcome card
 
     private func buildVectorLogoLayers() {
         let size = Self.iconSize
@@ -289,7 +282,7 @@ final class WelcomeArtworkView: NSView {
         let rootBounds = CGRect(origin: .zero, size: CGSize(width: size, height: size))
 
         // 1. Dark obsidian continuous squircle card matching Base-512.png exact bounds.
-        let sqRect = CGRect(x: 68 * s, y: (512 - 439) * s, width: 375 * s, height: 374 * s)
+        let sqRect = CGRect(x: 53 * s, y: 53 * s, width: 406 * s, height: 406 * s)
         let squircle = CAGradientLayer()
         squircle.frame = sqRect
         WelcomeAppearance.applyContinuousCorners(to: squircle, radius: 85 * s)
@@ -371,146 +364,12 @@ final class WelcomeArtworkView: NSView {
         vectorHostLayer.addSublayer(blueprintHost)
         blueprintGridLayer = blueprintHost
 
-        // 2. Outer 299-degree Electric Blue 3D neon arc (extruded depth + luminous rim + electric core).
-        let blueTopPath = Self.ellipseArcPath(size: size, cx: 256, cyTop: 243, rx: 122, ry: 109, startDegTop: 163, sweepDegClockwiseTop: 299)
-        let blueDepthPath = Self.ellipseArcPath(size: size, cx: 256, cyTop: 263, rx: 122, ry: 109, startDegTop: 163, sweepDegClockwiseTop: 299)
-
-        let blueDepth = makeStrokeLayer(
-            frame: rootBounds,
-            path: blueDepthPath,
-            color: NSColor(srgbRed: 0.16, green: 0.36, blue: 0.92, alpha: 0.92),
-            lineWidth: 36 * s,
-            glowColor: NSColor(srgbRed: 0.14, green: 0.54, blue: 1.0, alpha: 1.0),
-            glowOpacity: 0.85,
-            glowRadius: 24 * s
-        )
-        let blueRim = makeStrokeLayer(
-            frame: rootBounds,
-            path: blueTopPath,
-            color: NSColor(srgbRed: 0.45, green: 0.86, blue: 1.0, alpha: 0.95),
-            lineWidth: 36 * s,
-            glowColor: NSColor(srgbRed: 0.20, green: 0.72, blue: 1.0, alpha: 1.0),
-            glowOpacity: 0.80,
-            glowRadius: 14 * s
-        )
-        let blueCore = makeStrokeLayer(
-            frame: rootBounds,
-            path: blueTopPath,
-            color: NSColor(srgbRed: 0.22, green: 0.50, blue: 0.94, alpha: 1.0),
-            lineWidth: 26 * s
-        )
-        blueLayers = [blueDepth, blueRim, blueCore]
-        blueLayers.forEach(vectorHostLayer.addSublayer)
-
-        // 3. Inner Orchid Purple 3D torus ring (split into two 180-degree arcs so full 360° never collapses).
-        let purpleTopPath = Self.ellipseArcPath(size: size, cx: 255, cyTop: 241, rx: 58, ry: 50, startDegTop: 270, sweepDegClockwiseTop: 360)
-        let purpleDepthPath = Self.ellipseArcPath(size: size, cx: 255, cyTop: 263, rx: 58, ry: 50, startDegTop: 270, sweepDegClockwiseTop: 360)
-
-        let purpleDepth = makeStrokeLayer(
-            frame: rootBounds,
-            path: purpleDepthPath,
-            color: NSColor(srgbRed: 0.50, green: 0.18, blue: 0.90, alpha: 0.94),
-            lineWidth: 32 * s,
-            glowColor: NSColor(srgbRed: 0.78, green: 0.26, blue: 1.0, alpha: 1.0),
-            glowOpacity: 0.85,
-            glowRadius: 20 * s
-        )
-        let purpleRim = makeStrokeLayer(
-            frame: rootBounds,
-            path: purpleTopPath,
-            color: NSColor(srgbRed: 0.94, green: 0.62, blue: 0.98, alpha: 0.96),
-            lineWidth: 32 * s,
-            glowColor: NSColor(srgbRed: 0.85, green: 0.35, blue: 1.0, alpha: 1.0),
-            glowOpacity: 0.72,
-            glowRadius: 12 * s
-        )
-        let purpleCore = makeStrokeLayer(
-            frame: rootBounds,
-            path: purpleTopPath,
-            color: NSColor(srgbRed: 0.72, green: 0.25, blue: 0.93, alpha: 1.0),
-            lineWidth: 22 * s
-        )
-        purpleLayers = [purpleDepth, purpleRim, purpleCore]
-        purpleLayers.forEach(vectorHostLayer.addSublayer)
-
-        // 4. Bottom-left Luminous Mint 3D cylinder puck grouped into one container so top, wall, and depth scale cleanly together.
-        let dotGroupRect = CGRect(x: (164 - 23) * s, y: (512 - 355 - 21) * s, width: 46 * s, height: 58 * s)
-        let dotGroup = CALayer()
-        dotGroup.frame = dotGroupRect
-
-        let dotSize = CGSize(width: 46 * s, height: 42 * s)
-        let dotBodyPath = CGMutablePath()
-        dotBodyPath.addEllipse(in: CGRect(origin: .zero, size: dotSize))
-        dotBodyPath.addRect(CGRect(x: 0, y: 21 * s, width: 46 * s, height: 16 * s))
-
-        let dotDepth = CAShapeLayer()
-        dotDepth.frame = CGRect(origin: .zero, size: dotGroupRect.size)
-        dotDepth.path = dotBodyPath
-        dotDepth.fillColor = NSColor(srgbRed: 0.28, green: 0.82, blue: 0.64, alpha: 1.0).cgColor
-        dotDepth.shadowColor = NSColor(srgbRed: 0.32, green: 0.98, blue: 0.74, alpha: 1.0).cgColor
-        dotDepth.shadowOpacity = 0.92
-        dotDepth.shadowRadius = 18 * s
-        dotDepth.shadowOffset = .zero
-
-        let dotTop = CAShapeLayer()
-        dotTop.frame = CGRect(origin: CGPoint(x: 0, y: 16 * s), size: dotSize)
-        dotTop.path = CGPath(ellipseIn: CGRect(origin: .zero, size: dotSize), transform: nil)
-        dotTop.fillColor = NSColor(srgbRed: 0.48, green: 0.98, blue: 0.80, alpha: 1.0).cgColor
-
-        dotGroup.addSublayer(dotDepth)
-        dotGroup.addSublayer(dotTop)
-        vectorHostLayer.addSublayer(dotGroup)
-        dotContainerLayer = dotGroup
-        dotDepthLayer = dotDepth
-
-        // 5. Crisp core wireframe skeleton layers (invisible at rest; trace out the core icon
-        // contours, survive when excess drafting guides fade, then thicken into colored 3D strokes).
-        let wireHost = CALayer()
-        wireHost.frame = rootBounds
-        wireHost.opacity = 0
-
-        let wireBlue = makeStrokeLayer(
-            frame: rootBounds,
-            path: blueTopPath,
-            color: NSColor(srgbRed: 0.84, green: 0.94, blue: 1.0, alpha: 0.96),
-            lineWidth: 2.4 * s,
-            glowColor: NSColor(srgbRed: 0.50, green: 0.84, blue: 1.0, alpha: 1.0),
-            glowOpacity: 0.55,
-            glowRadius: 4.5 * s
-        )
-        let wirePurple = makeStrokeLayer(
-            frame: rootBounds,
-            path: purpleTopPath,
-            color: NSColor(srgbRed: 0.95, green: 0.86, blue: 1.0, alpha: 0.96),
-            lineWidth: 2.2 * s,
-            glowColor: NSColor(srgbRed: 0.85, green: 0.52, blue: 1.0, alpha: 1.0),
-            glowOpacity: 0.50,
-            glowRadius: 4.0 * s
-        )
-        let wireDotRect = CGRect(
-            x: dotGroupRect.minX,
-            y: dotGroupRect.minY + 16 * s,
-            width: dotSize.width,
-            height: dotSize.height
-        )
-        let wireDot = makeStrokeLayer(
-            frame: rootBounds,
-            path: CGPath(ellipseIn: wireDotRect, transform: nil),
-            color: NSColor(srgbRed: 0.82, green: 1.0, blue: 0.93, alpha: 0.96),
-            lineWidth: 2.2 * s,
-            glowColor: NSColor(srgbRed: 0.36, green: 0.96, blue: 0.76, alpha: 1.0),
-            glowOpacity: 0.50,
-            glowRadius: 4.0 * s
-        )
-
-        wireHost.addSublayer(wireBlue)
-        wireHost.addSublayer(wirePurple)
-        wireHost.addSublayer(wireDot)
-        vectorHostLayer.addSublayer(wireHost)
-        wireframeLayer = wireHost
-        wireBlueLayer = wireBlue
-        wirePurpleLayer = wirePurple
-        wireDotLayer = wireDot
+        // Keep the same opening, replay, reduced-motion and success timelines.
+        // Use the installed icon so the onboarding and Finder artwork stay in sync.
+        brandIcon.frame = rootBounds
+        brandIcon.contentsGravity = .resizeAspect
+        brandIcon.contents = NSApp.applicationIconImage.cgImage(forProposedRect: nil, context: nil, hints: nil)
+        vectorHostLayer.addSublayer(brandIcon)
     }
 
     private func updateVectorBackingScale(multiplier: CGFloat) {
@@ -522,31 +381,6 @@ final class WelcomeArtworkView: NSView {
             layer.sublayers?.forEach(applyScale)
         }
         applyScale(to: vectorHostLayer)
-    }
-
-    private func makeStrokeLayer(
-        frame: CGRect,
-        path: CGPath,
-        color: NSColor,
-        lineWidth: CGFloat,
-        glowColor: NSColor? = nil,
-        glowOpacity: Float = 0,
-        glowRadius: CGFloat = 0
-    ) -> CAShapeLayer {
-        let shape = CAShapeLayer()
-        shape.frame = frame
-        shape.path = path
-        shape.fillColor = nil
-        shape.strokeColor = color.cgColor
-        shape.lineWidth = lineWidth
-        shape.lineCap = .round
-        if let glowColor {
-            shape.shadowColor = glowColor.cgColor
-            shape.shadowOpacity = glowOpacity
-            shape.shadowRadius = glowRadius
-            shape.shadowOffset = .zero
-        }
-        return shape
     }
 
     private static func ellipseArcPath(
@@ -588,7 +422,6 @@ final class WelcomeArtworkView: NSView {
         let smoothCurve = CAMediaTimingFunction(controlPoints: 0.22, 1.0, 0.36, 1.0)
         let contractCurve = CAMediaTimingFunction(controlPoints: 0.35, 0.0, 0.20, 1.0)
         let flightCurve = CAMediaTimingFunction(controlPoints: 0.42, 0.0, 0.18, 1.0)
-        let s = Self.iconSize / 512.0
         let introStart = now + introDelay * slowScale
         let contractDuration: CFTimeInterval = 1.05
         // With `contractCurve` + overscan, +0.38s into contraction corresponds to ~50% visible shrink.
@@ -730,230 +563,19 @@ final class WelcomeArtworkView: NSView {
             }
         }
 
-        // Core wireframe skeleton traces out the 3 icon primitives with fine luminous borders,
-        // remains intact while excess guides vanish, thickens, then melts into the colored 3D layers.
-        let wireStart = draftStart + 0.16 * slowScale
-        if let wireframeLayer {
-            let wireHostEnvelope = CAKeyframeAnimation(keyPath: "opacity")
-            wireHostEnvelope.values = [0.0, 1.0, 1.0, 0.0]
-            wireHostEnvelope.keyTimes = [0.0, 0.08, 0.72, 1.0]
-            wireHostEnvelope.duration = 1.18
-            wireHostEnvelope.beginTime = wireStart
-            wireHostEnvelope.fillMode = .backwards
-            wireHostEnvelope.speed = speed
-            wireframeLayer.add(wireHostEnvelope, forKey: "welcome.wireHostOpacity")
-        }
-
-        if let wireBlueLayer {
-            let trace = CABasicAnimation(keyPath: "strokeEnd")
-            trace.fromValue = 0.0
-            trace.toValue = 1.0
-            trace.duration = 0.46
-            trace.beginTime = wireStart
-            trace.fillMode = .backwards
-            trace.timingFunction = smoothCurve
-            trace.speed = speed
-
-            let thicken = CABasicAnimation(keyPath: "lineWidth")
-            thicken.fromValue = 2.4 * s
-            thicken.toValue = 11.0 * s
-            thicken.duration = 0.40
-            thicken.beginTime = wireStart + 0.56 * slowScale
-            thicken.fillMode = .backwards
-            thicken.timingFunction = smoothCurve
-            thicken.speed = speed
-
-            wireBlueLayer.add(trace, forKey: "welcome.wireBlueTrace")
-            wireBlueLayer.add(thicken, forKey: "welcome.wireBlueThicken")
-        }
-
-        if let wireDotLayer {
-            let trace = CABasicAnimation(keyPath: "strokeEnd")
-            trace.fromValue = 0.0
-            trace.toValue = 1.0
-            trace.duration = 0.34
-            trace.beginTime = wireStart + 0.06 * slowScale
-            trace.fillMode = .backwards
-            trace.timingFunction = smoothCurve
-            trace.speed = speed
-            wireDotLayer.add(trace, forKey: "welcome.wireDotTrace")
-        }
-
-        if let wirePurpleLayer {
-            let trace = CABasicAnimation(keyPath: "strokeEnd")
-            trace.fromValue = 0.0
-            trace.toValue = 1.0
-            trace.duration = 0.44
-            trace.beginTime = wireStart + 0.10 * slowScale
-            trace.fillMode = .backwards
-            trace.timingFunction = smoothCurve
-            trace.speed = speed
-
-            let thicken = CABasicAnimation(keyPath: "lineWidth")
-            thicken.fromValue = 2.2 * s
-            thicken.toValue = 9.5 * s
-            thicken.duration = 0.38
-            thicken.beginTime = wireStart + 0.64 * slowScale
-            thicken.fillMode = .backwards
-            thicken.timingFunction = smoothCurve
-            thicken.speed = speed
-
-            wirePurpleLayer.add(trace, forKey: "welcome.wirePurpleTrace")
-            wirePurpleLayer.add(thicken, forKey: "welcome.wirePurpleThicken")
-        }
-
-        // Phase 4 & 5: Colored 3D layers thicken out of the wireframe, extrude into depth,
-        // and finally ignite their luminous neon glow ("加粗 → 上色显影 → 辉光特效").
-        let colorStart = draftStart + 0.78 * slowScale
-        let glowStart = draftStart + 1.20 * slowScale
-
-        // Outer Electric Blue 299° arc: [blueDepth, blueRim, blueCore]
-        for (index, shape) in blueLayers.enumerated() {
-            let isDepth = (index == 0)
-            let layerStart = colorStart + (isDepth ? 0.10 : 0.0) * slowScale
-            let targetWidth = shape.lineWidth
-
-            let fade = CABasicAnimation(keyPath: "opacity")
-            fade.fromValue = 0.0
-            fade.toValue = 1.0
-            fade.duration = 0.32
-            fade.beginTime = layerStart
-            fade.fillMode = .backwards
-            fade.timingFunction = smoothCurve
-            fade.speed = speed
-            shape.add(fade, forKey: "welcome.blueColorFade")
-
-            let swell = CABasicAnimation(keyPath: "lineWidth")
-            swell.fromValue = max(2.4 * s, targetWidth * 0.16)
-            swell.toValue = targetWidth
-            swell.duration = 0.48
-            swell.beginTime = layerStart
-            swell.fillMode = .backwards
-            swell.timingFunction = smoothCurve
-            swell.speed = speed
-            shape.add(swell, forKey: "welcome.blueSwell")
-
-            if isDepth {
-                let extrude = CABasicAnimation(keyPath: "position.y")
-                extrude.fromValue = shape.position.y + 20 * s
-                extrude.toValue = shape.position.y
-                extrude.duration = 0.46
-                extrude.beginTime = layerStart
-                extrude.fillMode = .backwards
-                extrude.timingFunction = smoothCurve
-                extrude.speed = speed
-                shape.add(extrude, forKey: "welcome.blueExtrude")
-            }
-
-            if shape.shadowOpacity > 0 {
-                addGlowIgnition(to: shape, beginTime: glowStart, duration: 0.44, curve: smoothCurve, speed: speed)
-            }
-        }
-
-        // Bottom-left Mint 3D cylinder puck: waits until both rings finish coloring & extruding,
-        // then glides gracefully down from above as the capstone beat (damping ratio ~0.80).
-        let dotDropStart = draftStart + 1.36 * slowScale
-        if let dotGroup = dotContainerLayer {
-            let dotFade = CABasicAnimation(keyPath: "opacity")
-            dotFade.fromValue = 0.0
-            dotFade.toValue = 1.0
-            dotFade.duration = 0.30
-            dotFade.beginTime = dotDropStart
-            dotFade.fillMode = .backwards
-            dotFade.timingFunction = CAMediaTimingFunction(controlPoints: 0.16, 1.0, 0.30, 1.0)
-            dotFade.speed = speed
-
-            let dotDrop = WelcomeMotion.spring(keyPath: "transform", mass: 1.45, stiffness: 112, damping: 20.5)
-            dotDrop.fromValue = NSValue(
-                caTransform3D: WelcomeMotion.centeredTransform(scale: 0.90, dy: 156 * s, for: dotGroup)
-            )
-            dotDrop.toValue = NSValue(caTransform3D: CATransform3DIdentity)
-            dotDrop.beginTime = dotDropStart
-            dotDrop.fillMode = .backwards
-
-            dotGroup.add(dotFade, forKey: "welcome.dotFade")
-            dotGroup.add(dotDrop, forKey: "welcome.dotDrop")
-        }
-        if let dotDepthLayer, dotDepthLayer.shadowOpacity > 0 {
-            addGlowIgnition(to: dotDepthLayer, beginTime: dotDropStart + 0.36 * slowScale, duration: 0.42, curve: smoothCurve, speed: speed)
-        }
-
-        // Inner Orchid Purple 360° torus: [purpleDepth, purpleRim, purpleCore]
-        let purpleColorStart = colorStart + 0.08 * slowScale
-        for (index, shape) in purpleLayers.enumerated() {
-            let isDepth = (index == 0)
-            let layerStart = purpleColorStart + (isDepth ? 0.09 : 0.0) * slowScale
-            let targetWidth = shape.lineWidth
-
-            let fade = CABasicAnimation(keyPath: "opacity")
-            fade.fromValue = 0.0
-            fade.toValue = 1.0
-            fade.duration = 0.32
-            fade.beginTime = layerStart
-            fade.fillMode = .backwards
-            fade.timingFunction = smoothCurve
-            fade.speed = speed
-            shape.add(fade, forKey: "welcome.purpleColorFade")
-
-            let swell = CABasicAnimation(keyPath: "lineWidth")
-            swell.fromValue = max(2.2 * s, targetWidth * 0.16)
-            swell.toValue = targetWidth
-            swell.duration = 0.46
-            swell.beginTime = layerStart
-            swell.fillMode = .backwards
-            swell.timingFunction = smoothCurve
-            swell.speed = speed
-            shape.add(swell, forKey: "welcome.purpleSwell")
-
-            if isDepth {
-                let extrude = CABasicAnimation(keyPath: "position.y")
-                extrude.fromValue = shape.position.y + 22 * s
-                extrude.toValue = shape.position.y
-                extrude.duration = 0.46
-                extrude.beginTime = layerStart
-                extrude.fillMode = .backwards
-                extrude.timingFunction = smoothCurve
-                extrude.speed = speed
-                shape.add(extrude, forKey: "welcome.purpleExtrude")
-            }
-
-            if shape.shadowOpacity > 0 {
-                addGlowIgnition(to: shape, beginTime: glowStart + 0.06 * slowScale, duration: 0.44, curve: smoothCurve, speed: speed)
-            }
-        }
+        let reveal = CABasicAnimation(keyPath: "opacity")
+        reveal.fromValue = 0
+        reveal.toValue = 1
+        reveal.beginTime = draftStart + 0.46 * slowScale
+        reveal.duration = 0.85
+        reveal.fillMode = .backwards
+        reveal.timingFunction = smoothCurve
+        reveal.speed = speed
+        brandIcon.add(reveal, forKey: "welcome.auroraReveal")
 
         // Once landed at 96pt, sweep a Liquid-Glass highlight across the permanent vector squircle.
         let landedAt = flightDelay + flightDuration
         playSheenSweep(delay: landedAt + 0.10, duration: 1.15, tint: .white)
-    }
-
-    private func addGlowIgnition(
-        to layer: CALayer,
-        beginTime: CFTimeInterval,
-        duration: CFTimeInterval,
-        curve: CAMediaTimingFunction,
-        speed: Float
-    ) {
-        let opacityAnim = CABasicAnimation(keyPath: "shadowOpacity")
-        opacityAnim.fromValue = NSNumber(value: Float(0.0))
-        opacityAnim.toValue = NSNumber(value: layer.shadowOpacity)
-        opacityAnim.duration = duration
-        opacityAnim.beginTime = beginTime
-        opacityAnim.fillMode = .backwards
-        opacityAnim.timingFunction = curve
-        opacityAnim.speed = speed
-
-        let radiusAnim = CABasicAnimation(keyPath: "shadowRadius")
-        radiusAnim.fromValue = CGFloat(0.0)
-        radiusAnim.toValue = layer.shadowRadius
-        radiusAnim.duration = duration
-        radiusAnim.beginTime = beginTime
-        radiusAnim.fillMode = .backwards
-        radiusAnim.timingFunction = curve
-        radiusAnim.speed = speed
-
-        layer.add(opacityAnim, forKey: "welcome.glowOpacity")
-        layer.add(radiusAnim, forKey: "welcome.glowRadius")
     }
 
     private func playSheenSweep(delay: CFTimeInterval, duration: CFTimeInterval, tint: NSColor) {
