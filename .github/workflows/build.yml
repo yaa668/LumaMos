@@ -1,0 +1,36 @@
+name: LumaMos macOS
+on:
+  push:
+    branches: [develop, main]
+    paths-ignore: ['**.md']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: macos-26
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Xcode and offline checks
+        run: |
+          xcodebuild -version
+          bash scripts/qa/lint-logi-boundary.sh
+          plutil -lint Mos/Info.plist
+          plutil -lint Mos.xcodeproj/project.pbxproj
+      - name: Build and run tests on a clean macOS runner
+        run: |
+          set -eo pipefail
+          xcodebuild -project Mos.xcodeproj -scheme Debug -configuration Debug -destination 'platform=macOS' -derivedDataPath "$RUNNER_TEMP/dd" -testPlan Debug CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= test > "$RUNNER_TEMP/test.log" 2>&1 || {
+            grep -E 'error:|failed|Testing cancelled|Test Case .*failed' "$RUNNER_TEMP/test.log" | head -100 || true
+            tail -40 "$RUNNER_TEMP/test.log"
+            exit 1
+          }
+          tail -20 "$RUNNER_TEMP/test.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-log
+          path: ${{ runner.temp }}/test.log

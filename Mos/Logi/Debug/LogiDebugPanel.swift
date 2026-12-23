@@ -438,7 +438,7 @@ class LogiDebugPanel: NSObject {
     // MARK: - Logging API
 
     #if DEBUG
-    private static let autoLogQueue = DispatchQueue(label: "me.caldis.Mos.LogiDebugPanel.autoLog")
+    private static let autoLogQueue = DispatchQueue(label: "com.yaa668.lumamos.LogiDebugPanel.autoLog")
     private static let autoLogLatestFileName = "hidpp-debug-latest.log"
     private static var autoLogInitialized = false
     private static var autoLogSessionURL: URL?
@@ -536,12 +536,12 @@ class LogiDebugPanel: NSObject {
             ?? FileManager.default.homeDirectoryForCurrentUser.appendingPathComponent("Library", isDirectory: true)
         return library
             .appendingPathComponent("Logs", isDirectory: true)
-            .appendingPathComponent("Mos", isDirectory: true)
+            .appendingPathComponent("LumaMos", isDirectory: true)
     }
 
     private class func autoLogHeader() -> String {
         return [
-            "# Mos HID++ debug log",
+            "# LumaMos HID++ debug log",
             "# Session started: \(fullTimestamp())",
             "# Latest file: \(autoLogLatestFileName)",
             "",

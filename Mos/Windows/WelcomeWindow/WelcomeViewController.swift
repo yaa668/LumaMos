@@ -176,7 +176,7 @@ final class WelcomeViewController: NSViewController {
     // MARK: - View Construction
 
     private func configureHeader() {
-        let headline = NSLocalizedString("Welcome to Mos", comment: "Welcome window title")
+        let headline = NSLocalizedString("Welcome to LumaMos", comment: "Welcome window title")
         let titleParagraph = NSMutableParagraphStyle()
         titleParagraph.alignment = .center
         titleParagraph.lineBreakMode = .byWordWrapping
@@ -324,7 +324,7 @@ final class WelcomeViewController: NSViewController {
         let waiting = !authorized && hasRequestedAuthorization
 
         actionButton.title = authorized
-            ? NSLocalizedString("Start using Mos", comment: "Welcome completion button")
+            ? NSLocalizedString("Start using LumaMos", comment: "Welcome completion button")
             : NSLocalizedString("Grant Access", comment: "Welcome authorization button")
 
         backdropView.setAuthorized(authorized, animated: animated)

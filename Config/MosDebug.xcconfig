@@ -4,7 +4,7 @@
 // 使用的 HID Virtual Device) 在此配置下自动降级。拥有该能力的维护者在同目录创建
 // MosDebug.local.xcconfig (不进入 git, 模板见 MosDebug.local.xcconfig.example) 覆盖下面的值
 
-PRODUCT_BUNDLE_IDENTIFIER = com.caldis.Mos.debug
+PRODUCT_BUNDLE_IDENTIFIER = com.yaa668.lumamos.debug
 CODE_SIGN_ENTITLEMENTS = Mos/MosDebug.entitlements
 
 #include? "MosDebug.local.xcconfig"

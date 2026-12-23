@@ -184,7 +184,6 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         LogiUsageBootstrap.installOptionsObservers()
         LogiUsageBootstrap.refreshAll()
         InputPermissionMonitor.shared.start()
-        UpdateManager.shared.scheduleCheckOnAppStartIfNeeded()
     }
 
     // 用户双击打开应用程序
@@ -228,7 +227,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
             WindowManager.shared.showWindow(withIdentifier: WINDOW_IDENTIFIER.introductionWindowController)
         case .pausedToast:
             Toast.show(
-                NSLocalizedString("Input access is unavailable. Mos is paused.", comment: "Shown when Mos cannot confirm input access before the last successful check expires."),
+                NSLocalizedString("Input access is unavailable. LumaMos is paused.", comment: "Shown when Mos cannot confirm input access before the last successful check expires."),
                 style: .warning,
                 duration: 5.0
             )

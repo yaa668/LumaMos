@@ -120,7 +120,7 @@ final class PreferencesWindowTransitionTests: XCTestCase {
         }
         defer { NotificationCenter.default.removeObserver(observer) }
 
-        for index in [1, 2, 3, 4, 5, 0, 1, 0, 2] {
+        for index in Array(1..<tabs.tabViewItems.count) + [0, 1, 0, 2] {
             tabs.selectedTabViewItemIndex = index
             settle(0.03)
         }

@@ -98,193 +98,97 @@
       }
     },
     "1su-Cm-MUc.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"After the update, macOS sometimes fails to authorize correctly.\\nRemove Mos from the list first, and then re-add Mos to authorize. (You can also drag the icon above directly)\"; ObjectID = \"1su-Cm-MUc\";",
+      "comment" : "Class = \"NSTextFieldCell\"; title = \"After the update, macOS sometimes fails to authorize correctly.\\nRemove LumaMos from the list first, and then re-add LumaMos to authorize. (You can also drag the icon above directly)\"; ObjectID = \"1su-Cm-MUc\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Po aktualizaci systému macOS se někdy může stát, že autorizace není rozpoznána.\nOdeberte Mos ze seznamu a poté jej znovu přidejte. (Ikonu můžete také přetáhnout přímo.)"
+            "value" : "Po aktualizaci systému macOS se někdy může stát, že autorizace není rozpoznána.\nOdeberte LumaMos ze seznamu a poté jej znovu přidejte. (Ikonu můžete také přetáhnout přímo.)"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "macOS kann manchmal aktualisierte App-Berechtigungen nicht verarbeiten.\nVersuchen Sie zunächst, Mos aus der Liste zu entfernen und dann erneut zu autorisieren, indem Sie das Mos-Symbol oben in die Bedienungshilfen-Liste ziehen."
+            "value" : "macOS kann manchmal aktualisierte App-Berechtigungen nicht verarbeiten.\nVersuchen Sie zunächst, LumaMos aus der Liste zu entfernen und dann erneut zu autorisieren, indem Sie das LumaMos-Symbol oben in die Bedienungshilfen-Liste ziehen."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Το macOS μερικές φορές αποτυγχάνει να διαχειριστεί ενημερωμένες άδειες εφαρμογής.\nΔοκιμάστε να αφαιρέσετε πρώτα το Mos από τη λίστα και στη συνέχεια να εξουσιοδοτήσετε ξανά σύροντας το εικονίδιο Mos παραπάνω στη λίστα προσβασιμότητας."
+            "value" : "Το macOS μερικές φορές αποτυγχάνει να διαχειριστεί ενημερωμένες άδειες εφαρμογής.\nΔοκιμάστε να αφαιρέσετε πρώτα το LumaMos από τη λίστα και στη συνέχεια να εξουσιοδοτήσετε ξανά σύροντας το εικονίδιο LumaMos παραπάνω στη λίστα προσβασιμότητας."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "After the update, macOS sometimes fails to authorize correctly.\nRemove Mos from the list first, and then re-add Mos to authorize. (You can also drag the icon above directly)"
+            "value" : "After the update, macOS sometimes fails to authorize correctly.\nRemove LumaMos from the list first, and then re-add LumaMos to authorize. (You can also drag the icon above directly)"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Après la mise à jour, macOS échoue parfois à autoriser correctement l’application.\nRetirez d’abord Mos de la liste, puis ajoutez-la de nouveau pour l’autoriser.\n(Vous pouvez aussi faire glisser l’icône ci-dessus directement.)"
+            "value" : "Après la mise à jour, macOS échoue parfois à autoriser correctement l’application.\nRetirez d’abord LumaMos de la liste, puis ajoutez-la de nouveau pour l’autoriser.\n(Vous pouvez aussi faire glisser l’icône ci-dessus directement.)"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "アプリ更新後、macOSはアクセスの許可に失敗することがあります。\nリストからMosを削除してから、Mosを追加し直して再認証してください。（上のMosアイコンをリストに直接ドラッグできます）"
+            "value" : "アプリ更新後、macOSはアクセスの許可に失敗することがあります。\nリストからLumaMosを削除してから、LumaMosを追加し直して再認証してください。（上のLumaMosアイコンをリストに直接ドラッグできます）"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "macOS가 업데이트된 앱 권한을 처리하지 못하는 경우가 있습니다.\n먼저 목록에서 Mos를 제거한 다음, 위의 Mos 아이콘을 손쉬운 사용 목록으로 드래그하여 다시 인증하십시오."
+            "value" : "macOS가 업데이트된 앱 권한을 처리하지 못하는 경우가 있습니다.\n먼저 목록에서 LumaMos를 제거한 다음, 위의 LumaMos 아이콘을 손쉬운 사용 목록으로 드래그하여 다시 인증하십시오."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "macOS иногда не может обработать обновленные разрешения приложения.\nПопробуйте сначала удалить Mos из списка, затем повторно авторизовать, перетащив значок Mos выше в список универсального доступа."
+            "value" : "macOS иногда не может обработать обновленные разрешения приложения.\nПопробуйте сначала удалить LumaMos из списка, затем повторно авторизовать, перетащив значок LumaMos выше в список универсального доступа."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "หลังอัปเดต บางครั้ง macOS อาจไม่สามารถอนุญาตสิทธิ์ได้อย่างถูกต้อง\nให้ลบ Mos ออกจากรายการก่อน แล้วเพิ่ม Mos กลับเข้าไปใหม่เพื่ออนุญาตสิทธิ์อีกครั้ง (หรือจะลากไอคอนด้านบนไปวางโดยตรงก็ได้)"
+            "value" : "หลังอัปเดต บางครั้ง macOS อาจไม่สามารถอนุญาตสิทธิ์ได้อย่างถูกต้อง\nให้ลบ LumaMos ออกจากรายการก่อน แล้วเพิ่ม LumaMos กลับเข้าไปใหม่เพื่ออนุญาตสิทธิ์อีกครั้ง (หรือจะลากไอคอนด้านบนไปวางโดยตรงก็ได้)"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "macOS bazen güncellenmiş uygulama izinlerini işleyemez.\nÖnce Mos'u listeden kaldırmayı deneyin, ardından yukarıdaki Mos simgesini erişilebilirlik listesine sürükleyerek yeniden yetkilendirin."
+            "value" : "macOS bazen güncellenmiş uygulama izinlerini işleyemez.\nÖnce LumaMos'u listeden kaldırmayı deneyin, ardından yukarıdaki LumaMos simgesini erişilebilirlik listesine sürükleyerek yeniden yetkilendirin."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "macOS іноді не може обробити оновлені дозволи програми.\nСпробуйте спочатку видалити Mos зі списку, потім повторно авторизувати, перетягнувши значок Mos вище до списку доступності."
+            "value" : "macOS іноді не може обробити оновлені дозволи програми.\nСпробуйте спочатку видалити LumaMos зі списку, потім повторно авторизувати, перетягнувши значок LumaMos вище до списку доступності."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS 有时无法处理更新的应用权限。\n请先从列表中移除 Mos，然后将上方的 Mos 图标拖到辅助功能列表中以重新授权。"
+            "value" : "macOS 有时无法处理更新的应用权限。\n请先从列表中移除 LumaMos，然后将上方的 LumaMos 图标拖到辅助功能列表中以重新授权。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "macOS 有時無法處理更新的應用程式權限。\n請先從列表中移除 Mos，然後將上方的 Mos 圖示拖移到輔助使用列表中以重新授權。"
+            "value" : "macOS 有時無法處理更新的應用程式權限。\n請先從列表中移除 LumaMos，然後將上方的 LumaMos 圖示拖移到輔助使用列表中以重新授權。"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "macOS 有時無法處理更新的應用程式權限。\n請先從列表中移除 Mos，然後將上方的 Mos 圖示拖移到輔助使用列表中以重新授權。"
+            "value" : "macOS 有時無法處理更新的應用程式權限。\n請先從列表中移除 LumaMos，然後將上方的 LumaMos 圖示拖移到輔助使用列表中以重新授權。"
           }
         },
         "zh-Hant-TW" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "macOS 有時無法處理更新的應用程式權限。\n請先從列表中移除 Mos，然後將上方的 Mos 圖示拖移到輔助使用列表中以重新授權。"
-          }
-        }
-      }
-    },
-    "2AK-Pu-mot.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Mos\"; ObjectID = \"2AK-Pu-mot\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mos"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mos"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mos"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Mos"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mos"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mos"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mos"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mos"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mos"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mos"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mos"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mos"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mos"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mos"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mos"
+            "value" : "macOS 有時無法處理更新的應用程式權限。\n請先從列表中移除 LumaMos，然後將上方的 LumaMos 圖示拖移到輔助使用列表中以重新授權。"
           }
         }
       }
@@ -405,294 +309,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "自訂滑鼠按鍵以提升體驗"
-          }
-        }
-      }
-    },
-    "2v8-3K-NkQ.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Andrew Mclaren(@mclvren)\"; ObjectID = \"2v8-3K-NkQ\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Andrew Mclaren(@mclvren)"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Andrew Mclaren(@mclvren)"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Andrew Mclaren(@mclvren)"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Andrew Mclaren(@mclvren)"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Andrew Mclaren(@mclvren)"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Andrew Mclaren(@mclvren)"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Andrew Mclaren(@mclvren)"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Andrew Mclaren(@mclvren)"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Andrew Mclaren(@mclvren)"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Andrew Mclaren(@mclvren)"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Andrew Mclaren(@mclvren)"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Andrew Mclaren(@mclvren)"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Andrew Mclaren(@mclvren)"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Andrew Mclaren(@mclvren)"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Andrew Mclaren(@mclvren)"
-          }
-        }
-      }
-    },
-    "5cx-xS-eRe.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Just some little job for your mouse.\"; ObjectID = \"5cx-xS-eRe\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Malý praktický nástroj pro vaší myš."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nur eine kleine Aufgabe für Ihre Maus."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Απλά μια μικρή δουλειά για το ποντίκι σας."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Just some little job for your mouse."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Un petit job pour votre souris."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "マウスのちょっとした便利ツール。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "여러분의 마우스를 위한 작은 소품."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Просто небольшая работа для вашей мыши."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "แค่งานเล็กๆ น้อยๆ เพื่อเมาส์ของคุณ"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fareniz için küçük bir iş."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Просто невелика робота для вашої миші."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "很惭愧，就做了一点微小的工作"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "很慚愧，就做了一點微小的工作"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "很慚愧，就做了一點微小的工作"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "很慚愧，就做了一點微小的工作"
-          }
-        }
-      }
-    },
-    "5Yv-xg-jrn.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Korean\"; ObjectID = \"5Yv-xg-jrn\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Korejština"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Koreanisch"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Κορεατικά"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Korean"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Coréen"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "韓国語"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "한국어"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Корейский"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เกาหลี"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Korece"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Корейська"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "韩语"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "韓文"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "韓文"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "韓文"
           }
         }
       }
@@ -1164,198 +780,6 @@
         }
       }
     },
-    "99M-8D-HLN.title" : {
-      "comment" : "Class = \"NSButtonCell\"; title = \"GitHub\"; ObjectID = \"99M-8D-HLN\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GitHub"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GitHub"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GitHub"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "GitHub"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GitHub"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GitHub"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GitHub"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GitHub"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GitHub"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GitHub"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GitHub"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GitHub"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GitHub"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GitHub"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GitHub"
-          }
-        }
-      }
-    },
-    "265-WS-XEd.title" : {
-      "comment" : "Class = \"NSButtonCell\"; title = \"Contributors\"; ObjectID = \"265-WS-XEd\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Přispěvatelé"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Mitwirkende"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Οι Συνεισφέροντες"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Contributors"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Contributeurs"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "コントリビューター"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "기여자들"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Авторы"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ผู้ร่วมพัฒนา"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Katkı Sağlayıcılar"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Учасники"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "贡献者们"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "貢獻者名單"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "貢獻者名單"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "貢獻者名單"
-          }
-        }
-      }
-    },
     "a3I-0T-N5a.title" : {
       "comment" : "Class = \"NSTextFieldCell\"; title = \"Application Name\"; ObjectID = \"a3I-0T-N5a\";",
       "extractionState" : "extracted_with_value",
@@ -1640,293 +1064,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "狀態列圖示"
-          }
-        }
-      }
-    },
-    "AM8-cj-DnH.title" : {
-      "comment" : "Class = \"NSButtonCell\"; title = \"Feed 🍥 a fet MEOW\"; ObjectID = \"AM8-cj-DnH\";",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nakrmit 🍥 kočičku MEOW"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Spenden"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Feed 🍥 a pet MEOW"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Feed 🍥 a pet MEOW"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nourrissez 🍥 un animal MIAOU"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "うちの猫に餌をやってください🍥"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "배고픈 고양이에게 🍥 을"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Покормить 🍥 кота"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เลี้ยงข้าว 🍥 น้องแมว MEOW"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Şişman bir Kediyi 🍥 besle"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Нагодуйте 🍥 кота МЯУ"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "喂胖大咪"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "餵肥大咪"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "餵肥大咪"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "餵肥大咪"
-          }
-        }
-      }
-    },
-    "aPi-cE-maK.title" : {
-      "comment" : "Class = \"NSButtonCell\"; title = \"Donate via PayPal\"; ObjectID = \"aPi-cE-maK\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Darovat přes PayPal"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Donate using PayPal"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Κάντε δωρεά μέσω PayPal"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Donate via PayPal"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Donnez via PayPal"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PayPalで寄付"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Paypal을 이용하여 기부"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Донат PayPal"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "บริจาคผ่าน PayPal"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PayPal kullanarak bağış yap"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Пожертвувати через PayPal"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "通过 Paypal 捐赠"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "透過 PayPal 捐贈"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "透過 PayPal 捐贈"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "透過 PayPal 捐贈"
-          }
-        }
-      }
-    },
-    "Aur-fR-tik.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Current Version\"; ObjectID = \"Aur-fR-tik\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktuální verze"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktuelle Version"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Τρέχουσα Έκδοση"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Current Version"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Version actuelle"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "現在のバージョン"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "현재 버전"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Текущая версия"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เวอร์ชันปัจจุบัน"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geçerli Sürüm"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Поточна версія"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "当前版本"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "目前版本"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "目前版本"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "目前版本"
           }
         }
       }
@@ -2220,97 +1357,97 @@
       }
     },
     "bB5-2R-9Da.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Re-run Mos again to show the hidden Icon\"; ObjectID = \"bB5-2R-9Da\";",
+      "comment" : "Class = \"NSTextFieldCell\"; title = \"Re-run LumaMos again to show the hidden Icon\"; ObjectID = \"bB5-2R-9Da\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skrytou ikonu zobrazíte opětovným spuštěním aplikace Mos"
+            "value" : "Skrytou ikonu zobrazíte opětovným spuštěním aplikace LumaMos"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mos neustarten, um das ausgeblendete Symbol zu zeigen"
+            "value" : "LumaMos neustarten, um das ausgeblendete Symbol zu zeigen"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Εκτελέστε ξανά το Mos για εμφάνιση του κρυφού εικονιδίου"
+            "value" : "Εκτελέστε ξανά το LumaMos για εμφάνιση του κρυφού εικονιδίου"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Re-run Mos again to show the hidden Icon"
+            "value" : "Re-run LumaMos again to show the hidden Icon"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Relancez Mos pour afficher l’icône masquée"
+            "value" : "Relancez LumaMos pour afficher l’icône masquée"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "アイコンを再表示するには、Mosを再実行してください"
+            "value" : "アイコンを再表示するには、LumaMosを再実行してください"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "숨겨진 아이콘을 표시하려면 Mos를 다시 실행하세요"
+            "value" : "숨겨진 아이콘을 표시하려면 LumaMos를 다시 실행하세요"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Перезапустите Mos, чтобы иконка вновь появилась"
+            "value" : "Перезапустите LumaMos, чтобы иконка вновь появилась"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เปิด Mos อีกครั้งเพื่อแสดงไอคอนที่ซ่อนอยู่"
+            "value" : "เปิด LumaMos อีกครั้งเพื่อแสดงไอคอนที่ซ่อนอยู่"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gizli Simgeyi görmek için Mos'u tekrar çalıştırın"
+            "value" : "Gizli Simgeyi görmek için LumaMos'u tekrar çalıştırın"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Перезапустіть Mos знову, щоб показати прихований значок"
+            "value" : "Перезапустіть LumaMos знову, щоб показати прихований значок"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "再次运行 Mos 以显示状态栏图标"
+            "value" : "再次运行 LumaMos 以显示状态栏图标"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "重新執行 Mos 即可重新顯示狀態列圖示"
+            "value" : "重新執行 LumaMos 即可重新顯示狀態列圖示"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "重新執行 Mos 即可重新顯示狀態列圖示"
+            "value" : "重新執行 LumaMos 即可重新顯示狀態列圖示"
           }
         },
         "zh-Hant-TW" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "重新執行 Mos 即可重新顯示狀態列圖示"
+            "value" : "重新執行 LumaMos 即可重新顯示狀態列圖示"
           }
         }
       }
@@ -2891,194 +2028,98 @@
         }
       }
     },
-    "Car-A5-sHp.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Turkish\"; ObjectID = \"Car-A5-sHp\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Turečtina"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Türkisch"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Τουρκικά"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Turkish"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Turc"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "トルコ語"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "터키어"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Турецкий"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ตุรกี"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Türkçe"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Турецька"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "土耳其语"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "土耳其文"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "土耳其文"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "土耳其文"
-          }
-        }
-      }
-    },
     "cIk-j1-vYt.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"You need to re-run Mos to change the settings\"; ObjectID = \"cIk-j1-vYt\";",
+      "comment" : "Class = \"NSTextFieldCell\"; title = \"You need to re-run LumaMos to change the settings\"; ObjectID = \"cIk-j1-vYt\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Musíte znovu spustit Mos, aby se projevila změna nastavení"
+            "value" : "Musíte znovu spustit LumaMos, aby se projevila změna nastavení"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Starten Sie Mos neu, um die Konfiguration zu ändern"
+            "value" : "Starten Sie LumaMos neu, um die Konfiguration zu ändern"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Εκτελέστε ξανά το Mos για να αλλάξετε τις ρυθμίσεις"
+            "value" : "Εκτελέστε ξανά το LumaMos για να αλλάξετε τις ρυθμίσεις"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "You need to re-run Mos to change the settings"
+            "value" : "You need to re-run LumaMos to change the settings"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vous devez relancer Mos pour prendre en compte ce paramétrage"
+            "value" : "Vous devez relancer LumaMos pour prendre en compte ce paramétrage"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mosを再起動して設定を適用してください"
+            "value" : "LumaMosを再起動して設定を適用してください"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Mos를 다시 실행하여 설정을 변경하세요"
+            "value" : "LumaMos를 다시 실행하여 설정을 변경하세요"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Перезапустите Mos для изменения конфигурации"
+            "value" : "Перезапустите LumaMos для изменения конфигурации"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "คุณต้องเปิด Mos ใหม่เพื่อเปลี่ยนการตั้งค่านี้"
+            "value" : "คุณต้องเปิด LumaMos ใหม่เพื่อเปลี่ยนการตั้งค่านี้"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Yapılandırmayı değiştirmek için Mos'u yeniden çalıştırın"
+            "value" : "Yapılandırmayı değiştirmek için LumaMos'u yeniden çalıştırın"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Перезапустіть Mos для зміни конфігурації"
+            "value" : "Перезапустіть LumaMos для зміни конфігурації"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "重新运行 Mos 以更改配置"
+            "value" : "重新运行 LumaMos 以更改配置"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "重新執行 Mos 以更改設定"
+            "value" : "重新執行 LumaMos 以更改設定"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "重新執行 Mos 以更改設定"
+            "value" : "重新執行 LumaMos 以更改設定"
           }
         },
         "zh-Hant-TW" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "重新執行 Mos 以更改設定"
+            "value" : "重新執行 LumaMos 以更改設定"
           }
         }
       }
@@ -3271,101 +2312,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "偏好設定"
-          }
-        }
-      }
-    },
-    "D0v-Oj-ekP.title" : {
-      "comment" : "Class = \"NSButtonCell\"; title = \"How fat is the cat ?\"; ObjectID = \"D0v-Oj-ekP\";",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jak tlustá je tato kočka?"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wie dick ist diese Katze?"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Πόσο παχύ είναι αυτό το γατί;"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "How fat is this cat?"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A quel point ce chat est gros ?"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MEOWをもっと見たいですか？"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "이 고양이는 얼마나 뚱뚱한지요?"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Насколько толстый этот кот?"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "แมวตัวนี้อ้วนแค่ไหนแล้วนะ?"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kedi ne kadar şişman?"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Наскільки товстий цей кіт?"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "它有多胖?"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "這🐱多胖？"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "這🐱多胖？"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "這🐱多胖？"
           }
         }
       }
@@ -4233,102 +3179,6 @@
         }
       }
     },
-    "EWu-DP-7Gj.title" : {
-      "comment" : "Class = \"NSViewController\"; title = \"Updates\"; ObjectID = \"EWu-DP-7Gj\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktualizace"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktualisierungen"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ενημερώσεις"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Updates"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mises à jour"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "更新"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "업데이트"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Обновления"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การอัปเดต"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Güncellemeler"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Оновлення"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "更新"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "更新"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "更新"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "更新"
-          }
-        }
-      }
-    },
     "Fgm-mm-22Q.placeholderString" : {
       "comment" : "Class = \"NSTextFieldCell\"; placeholderString = \"1-10\"; ObjectID = \"Fgm-mm-22Q\";",
       "extractionState" : "extracted_with_value",
@@ -4521,102 +3371,6 @@
         }
       }
     },
-    "FIh-fA-18k.title" : {
-      "comment" : "Class = \"NSButtonCell\"; title = \"Welcome Window\"; ObjectID = \"FIh-fA-18k\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uvítací okno"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Willkommensfenster"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Παράθυρο Καλωσορίσματος"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Welcome Window"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fenêtre de bienvenue"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ようこそウインドウ"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "환영합니다"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Окно приветствия"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "หน้าต่างต้อนรับ"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Karşılama Penceresi"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Вікно привітання"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "欢迎界面"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "歡迎畫面"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "歡迎畫面"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "歡迎畫面"
-          }
-        }
-      }
-    },
     "fXu-uF-M3Q.title" : {
       "comment" : "Class = \"NSTextFieldCell\"; title = \"Assign a button to a specific action\"; ObjectID = \"fXu-uF-M3Q\";",
       "extractionState" : "extracted_with_value",
@@ -4709,102 +3463,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "為按鍵分配特定操作"
-          }
-        }
-      }
-    },
-    "Gct-aO-hq1.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Russian\"; ObjectID = \"Gct-aO-hq1\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ruština"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Russisch"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ρωσικά"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Russian"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Russe"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ロシア語"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "러시아어"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Русский"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "รัสเซีย"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rusça"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Російська"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "俄语"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "俄文"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "俄文"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "俄文"
           }
         }
       }
@@ -5188,198 +3846,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "平滑垂直捲動"
-          }
-        }
-      }
-    },
-    "GWm-aK-UoV.title" : {
-      "comment" : "Class = \"NSButtonCell\"; title = \"Contributors List\"; ObjectID = \"GWm-aK-UoV\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seznam "
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Liste der Mitwirkenden"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Λίστα Συνεισφερόντων"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Contributors List"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Liste des contributeurs"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "コントリビューターリスト"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "기여자들"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Список разработчиков"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "รายชื่อผู้ร่วมพัฒนา"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Katkıda Bulunanlar Listesi"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Список учасників"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "贡献者名目"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "貢獻者名單"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "貢獻者名單"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "貢獻者名單"
-          }
-        }
-      }
-    },
-    "gz6-ih-1iJ.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"German\"; ObjectID = \"gz6-ih-1iJ\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nemčina"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Deutsch"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Γερμανικά"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "German"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Allemand"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ドイツ語"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "독일어"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Немецкий"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เยอรมัน"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Almanca"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Німецька"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "德语"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "德文"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "德文"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "德文"
           }
         }
       }
@@ -5768,102 +4234,6 @@
         }
       }
     },
-    "I6G-zh-cEt.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Wang Yudong(@wyudong)\"; ObjectID = \"I6G-zh-cEt\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wang Yudong(@wyudong)"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wang Yudong(@wyudong)"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wang Yudong(@wyudong)"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Wang Yudong(@wyudong)"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wang Yudong(@wyudong)"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wang Yudong(@wyudong)"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wang Yudong(@wyudong)"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wang Yudong(@wyudong)"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wang Yudong(@wyudong)"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wang Yudong(@wyudong)"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wang Yudong(@wyudong)"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wang Yudong(@wyudong)"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wang Yudong(@wyudong)"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wang Yudong(@wyudong)"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wang Yudong(@wyudong)"
-          }
-        }
-      }
-    },
     "iki-Jk-qSr.title" : {
       "comment" : "Class = \"NSTextFieldCell\"; title = \"Temporarily block smooth scrolling\"; ObjectID = \"iki-Jk-qSr\";",
       "extractionState" : "extracted_with_value",
@@ -5956,102 +4326,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "暫時停用平滑捲動"
-          }
-        }
-      }
-    },
-    "Imc-rJ-YnM.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \" jrthsr700tmax(@jrthsr700tmax), Crizant(@crizant)\"; ObjectID = \"Imc-rJ-YnM\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : " jrthsr700tmax(@jrthsr700tmax), Crizant(@crizant)"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : " jrthsr700tmax(@jrthsr700tmax), Crizant(@crizant)"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : " jrthsr700tmax(@jrthsr700tmax), Crizant(@crizant)"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : " jrthsr700tmax(@jrthsr700tmax), Crizant(@crizant)"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : " jrthsr700tmax(@jrthsr700tmax), Crizant(@crizant)"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "jrthsr700tmax(@jrthsr700tmax), Crizant(@crizant)"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : " jrthsr700tmax(@jrthsr700tmax), Crizant(@crizant)"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : " jrthsr700tmax(@jrthsr700tmax), Crizant(@crizant)"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : " jrthsr700tmax(@jrthsr700tmax), Crizant(@crizant)"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : " jrthsr700tmax(@jrthsr700tmax), Crizant(@crizant)"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : " jrthsr700tmax(@jrthsr700tmax), Crizant(@crizant)"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : " jrthsr700tmax(@jrthsr700tmax), Crizant(@crizant)"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : " jrthsr700tmax(@jrthsr700tmax), Crizant(@crizant)"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : " jrthsr700tmax(@jrthsr700tmax), Crizant(@crizant)"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : " jrthsr700tmax(@jrthsr700tmax), Crizant(@crizant)"
           }
         }
       }
@@ -6482,102 +4756,6 @@
         }
       }
     },
-    "jzQ-oc-Ugr.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Traditional Chinese\"; ObjectID = \"jzQ-oc-Ugr\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tradiční čínština"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Traditionelles Chinesisch"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Παραδοσιακά Κινεζικά"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Traditional Chinese"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chinois traditionnel"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "繁体中国語"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "중국어 번체"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Традиционный китайский"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "จีนตัวเต็ม"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geleneksel Çince"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Традиційна китайська"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "繁体中文"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "繁體中文"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "繁體中文"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "繁體中文"
-          }
-        }
-      }
-    },
     "KnM-kA-wn5.title" : {
       "comment" : "Class = \"NSTextFieldCell\"; title = \"Change vertical scrolling to horizontal scrolling\"; ObjectID = \"KnM-kA-wn5\";",
       "extractionState" : "extracted_with_value",
@@ -6889,174 +5067,6 @@
         }
       }
     },
-    "Lhz-x5-X0I.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Translation\"; ObjectID = \"Lhz-x5-X0I\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Překlad"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Übersetzung"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Μετάφραση"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Translation"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Traduction"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "翻訳"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "번역 기여자들"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Перевод"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การแปล"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Çeviri"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Переклад"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "译者"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "譯者"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "譯者"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "譯者"
-          }
-        }
-      }
-    },
-    "MI6-Tq-Nev.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"© 2017-2026 Caldis. All rights reserved.\"; ObjectID = \"MI6-Tq-Nev\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "© 2017-2026 Caldis. Všechna práva vyhrazena."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "© 2017-2026 Caldis. Alle Rechte vorbehalten."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "© 2017-2026 Caldis. All rights reserved."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "© 2017-2026 Caldis. All rights reserved."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "© 2017-2026 Caldis. Tous droits réservés."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "© 2017-2026 Caldis. All rights reserved."
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "© 2017-2026 Caldis. All rights reserved."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "© 2017-2026 Caldis. Все права защищены."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "© 2017-2026 Caldis สงวนลิขสิทธิ์"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "© 2017-2026 Caldis. Tüm hakları saklıdır."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "© 2017-2026 Caldis. Усі права захищено."
-          }
-        }
-      }
-    },
     "mmw-45-VYt.title" : {
       "comment" : "Class = \"NSMenuItem\"; title = \"⌥ Option\"; ObjectID = \"mmw-45-VYt\";",
       "extractionState" : "stale",
@@ -7153,102 +5163,6 @@
         }
       }
     },
-    "n8O-2V-Zob.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Seçkin Kükrer(@LeaveNhA)\"; ObjectID = \"n8O-2V-Zob\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seçkin Kükrer(@LeaveNhA)"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seçkin Kükrer(@LeaveNhA)"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seçkin Kükrer(@LeaveNhA)"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Seçkin Kükrer(@LeaveNhA)"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seçkin Kükrer(@LeaveNhA)"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seçkin Kükrer(@LeaveNhA)"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seçkin Kükrer(@LeaveNhA)"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seçkin Kükrer(@LeaveNhA)"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seçkin Kükrer(@LeaveNhA)"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seçkin Kükrer(@LeaveNhA)"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seçkin Kükrer(@LeaveNhA)"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seçkin Kükrer(@LeaveNhA)"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seçkin Kükrer(@LeaveNhA)"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seçkin Kükrer(@LeaveNhA)"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seçkin Kükrer(@LeaveNhA)"
-          }
-        }
-      }
-    },
     "Ngq-sZ-qrp.title" : {
       "comment" : "Class = \"NSTextFieldCell\"; title = \"Smooth Scrolling\"; ObjectID = \"Ngq-sZ-qrp\";",
       "extractionState" : "extracted_with_value",
@@ -7341,102 +5255,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "平滑捲動"
-          }
-        }
-      }
-    },
-    "NGY-5D-ZYm.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Selim(@lima0)\"; ObjectID = \"NGY-5D-ZYm\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selim(@lima0)"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selim(@lima0)"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selim(@lima0)"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Selim(@lima0)"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selim(@lima0)"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selim(@lima0)"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selim(@lima0)"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selim(@lima0)"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selim(@lima0)"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selim(@lima0)"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selim(@lima0)"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selim(@lima0)"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selim(@lima0)"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selim(@lima0)"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selim(@lima0)"
           }
         }
       }
@@ -8011,30 +5829,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "3.90"
-          }
-        }
-      }
-    },
-    "Qx7-hF-cCG.title" : {
-      "comment" : "Class = \"NSButtonCell\"; title = \"Including beta version\"; ObjectID = \"Qx7-hF-cCG\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zahrnout beta verze"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Including beta version"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "รวมเวอร์ชันเบต้า"
           }
         }
       }
@@ -8614,198 +6408,6 @@
         }
       }
     },
-    "SuH-MV-uUc.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Joshua Park(@godly-devotion), OrcaXS(@OrcaXS) ...\"; ObjectID = \"SuH-MV-uUc\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Joshua Park(@godly-devotion), OrcaXS(@OrcaXS) ..."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Joshua Park(@godly-devotion), OrcaXS(@OrcaXS) ..."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Joshua Park(@godly-devotion), OrcaXS(@OrcaXS) ..."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Joshua Park(@godly-devotion), OrcaXS(@OrcaXS) ..."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Joshua Park(@godly-devotion), OrcaXS(@OrcaXS) ..."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Joshua Park(@godly-devotion), OrcaXS(@OrcaXS) ..."
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Joshua Park(@godly-devotion), OrcaXS(@OrcaXS) ..."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Joshua Park(@godly-devotion), OrcaXS(@OrcaXS) ..."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Joshua Park(@godly-devotion), OrcaXS(@OrcaXS) ..."
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Joshua Park(@godly-devotion), OrcaXS(@OrcaXS) ..."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Joshua Park(@godly-devotion), OrcaXS(@OrcaXS) ..."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Joshua Park(@godly-devotion), OrcaXS(@OrcaXS) ..."
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Joshua Park(@godly-devotion), OrcaXS(@OrcaXS) ..."
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Joshua Park(@godly-devotion), OrcaXS(@OrcaXS) ..."
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Joshua Park(@godly-devotion), OrcaXS(@OrcaXS) ..."
-          }
-        }
-      }
-    },
-    "SUM-eh-Lms.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Other\"; ObjectID = \"SUM-eh-Lms\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ostatní"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Andere"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Άλλο"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Other"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Autre"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "その他"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "기타"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Другое"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "อื่นๆ"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Diğer"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Інше"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "其他"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "其他"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "其他"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "其他"
-          }
-        }
-      }
-    },
     "t00-ho-RN1.title" : {
       "comment" : "Class = \"NSTextFieldCell\"; title = \"Not effective?\"; ObjectID = \"t00-ho-RN1\";",
       "extractionState" : "extracted_with_value",
@@ -8998,102 +6600,6 @@
         }
       }
     },
-    "T9f-TL-GYj.title" : {
-      "comment" : "Class = \"NSButtonCell\"; title = \"Check Now\"; ObjectID = \"T9f-TL-GYj\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zkontrolovat nyní"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jetzt prüfen"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Έλεγχος Τώρα"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Check Now"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vérifier maintenant"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "今すぐ確認"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "지금 확인"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Проверить сейчас"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ตรวจสอบตอนนี้"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Şimdi Kontrol Et"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Перевірити зараз"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "获取新版本"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "尋找新版本"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "尋找新版本"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "尋找新版本"
-          }
-        }
-      }
-    },
     "ThS-Rm-st2.title" : {
       "comment" : "Class = \"NSTextFieldCell\"; title = \"No application is Special\"; ObjectID = \"ThS-Rm-st2\";",
       "extractionState" : "extracted_with_value",
@@ -9186,102 +6692,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "沒有特殊應用程式"
-          }
-        }
-      }
-    },
-    "Tje-UR-0oP.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Woosuk Park(@readingsnail)\"; ObjectID = \"Tje-UR-0oP\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Woosuk Park(@readingsnail)"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Woosuk Park(@readingsnail)"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Woosuk Park(@readingsnail)"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Woosuk Park(@readingsnail)"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Woosuk Park(@readingsnail)"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Woosuk Park(@readingsnail)"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Woosuk Park(@readingsnail)"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Woosuk Park(@readingsnail)"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Woosuk Park(@readingsnail)"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Woosuk Park(@readingsnail)"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Woosuk Park(@readingsnail)"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Woosuk Park(@readingsnail)"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Woosuk Park(@readingsnail)"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Woosuk Park(@readingsnail)"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Woosuk Park(@readingsnail)"
           }
         }
       }
@@ -9478,60 +6888,6 @@
         }
       }
     },
-    "u2R-oy-a1c.title" : {
-      "comment" : "Class = \"NSButtonCell\"; title = \"Buy me a coffee\"; ObjectID = \"u2R-oy-a1c\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kupte mi kávu"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Buy me a coffee"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Payez-moi un café"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เลี้ยงกาแฟสักแก้ว"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "请我喝咖"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "請我喝咖"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "請我飲咖"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "請我喝咖"
-          }
-        }
-      }
-    },
     "UJ4-y2-HO8.title" : {
       "comment" : "Class = \"NSMenuItem\"; title = \"⌥ Option\"; ObjectID = \"UJ4-y2-HO8\";",
       "extractionState" : "stale",
@@ -9629,96 +6985,96 @@
       }
     },
     "v26-RK-BtL.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"The allow list mode will make Mos only apply to apps within the application list.\"; ObjectID = \"v26-RK-BtL\";",
+      "comment" : "Class = \"NSTextFieldCell\"; title = \"The allow list mode will make LumaMos only apply to apps within the application list.\"; ObjectID = \"v26-RK-BtL\";",
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "V režimu povolených aplikací bude Mos aktivní pouze pro aplikace v tomto seznamu"
+            "value" : "V režimu povolených aplikací bude LumaMos aktivní pouze pro aplikace v tomto seznamu"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der Allowlistmodus bewirkt, dass Mos nur für Anwendungen innerhalb der Ausnahmeliste gilt."
+            "value" : "Der Allowlistmodus bewirkt, dass LumaMos nur für Anwendungen innerhalb der Ausnahmeliste gilt."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The allow list mode will make Mos only apply to apps within the application list."
+            "value" : "The allow list mode will make LumaMos only apply to apps within the application list."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The allowlist mode will make Mos only apply to apps within the application list."
+            "value" : "The allowlist mode will make LumaMos only apply to apps within the application list."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Le mode liste autorisée fait que Mos ne s’applique qu’aux apps de la liste."
+            "value" : "Le mode liste autorisée fait que LumaMos ne s’applique qu’aux apps de la liste."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "許可リストモードは、このリストにあるアプリのみにMosを適用します。"
+            "value" : "許可リストモードは、このリストにあるアプリのみにLumaMosを適用します。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "이 모드는 Mos가 제외 목록 안의 앱만 설정하게 해줍니다."
+            "value" : "이 모드는 LumaMos가 제외 목록 안의 앱만 설정하게 해줍니다."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Режим белого списка заставит Mos применяться только к приложениям из списка исключений."
+            "value" : "Режим белого списка заставит LumaMos применяться только к приложениям из списка исключений."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "โหมดรายการอนุญาตจะทำให้ Mos ทำงานเฉพาะกับแอปที่อยู่ในรายการแอปเท่านั้น"
+            "value" : "โหมดรายการอนุญาตจะทำให้ LumaMos ทำงานเฉพาะกับแอปที่อยู่ในรายการแอปเท่านั้น"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Beyaz liste modu, Mos'ın yalnızca istisna listesindeki uygulamalar için geçerli olmasını sağlar."
+            "value" : "Beyaz liste modu, LumaMos'ın yalnızca istisna listesindeki uygulamalar için geçerli olmasını sağlar."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Режим списку дозволених застосує Mos лише до програм у списку винятків."
+            "value" : "Режим списку дозволених застосує LumaMos лише до програм у списку винятків."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "启用白名单模式后, Mos 仅会对包含在例外列表内的程序启用, 其他的则不受任何影响"
+            "value" : "启用白名单模式后, LumaMos 仅会对包含在例外列表内的程序启用, 其他的则不受任何影响"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "啟用白名單模式後，Mos 只會對例外列表中的應用程式啟用，其他不受影響"
+            "value" : "啟用白名單模式後，LumaMos 只會對例外列表中的應用程式啟用，其他不受影響"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "啟用白名單模式後，Mos 只會對列表中的應用程式啟用，其他不受影響"
+            "value" : "啟用白名單模式後，LumaMos 只會對列表中的應用程式啟用，其他不受影響"
           }
         },
         "zh-Hant-TW" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "啟用白名單模式後，Mos 只會對列表中的應用程式啟用，其他不受影響"
+            "value" : "啟用白名單模式後，LumaMos 只會對列表中的應用程式啟用，其他不受影響"
           }
         }
       }
@@ -9911,102 +7267,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "35.00"
-          }
-        }
-      }
-    },
-    "vdI-K4-SBh.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Check for updates:\"; ObjectID = \"vdI-K4-SBh\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktualizace:"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Auf Aktualisierungen prüfen:"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Έλεγχος για ενημερώσεις:"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Check for updates:"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vérifier mises à jour :"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "アップデートを確認："
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "업데이트 확인:"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Проверить наличие обновлений:"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ตรวจสอบการอัปเดต:"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Güncellemeleri kontrol et:"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Перевірка оновлень:"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "检查更新:"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "檢查更新："
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "檢查更新："
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "檢查更新："
           }
         }
       }
@@ -10490,102 +7750,6 @@
         }
       }
     },
-    "wrT-sk-Qjf.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"English\"; ObjectID = \"wrT-sk-Qjf\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Angličtina"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Englisch"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Αγγλικά"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "English"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Anglais"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "英語"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "영어"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Английский"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "อังกฤษ"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "İngilizce"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Англійська"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "英语"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "英文"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "英文"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "英文"
-          }
-        }
-      }
-    },
     "xfG-Cd-oIk.headerCell.title" : {
       "comment" : "Class = \"NSTableColumn\"; headerCell.title = \" Application\"; ObjectID = \"xfG-Cd-oIk\";",
       "extractionState" : "extracted_with_value",
@@ -10874,80 +8038,8 @@
         }
       }
     },
-    "xnQ-YR-qNR.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Waiting for you\"; ObjectID = \"xnQ-YR-qNR\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Čekáme na vás"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wartet auf Sie"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Σας περιμένει"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Waiting for you"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vous attend"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "お待ちしています"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "기다리고 있습니다"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ожидает вас"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "รอคุณอยู่"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seni bekliyor"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Чекає на вас"
-          }
-        }
-      }
-    },
     "xoR-7p-3qj.title" : {
-      "comment" : "Class = \"NSButtonCell\"; title = \"Launch Mos at Login\"; ObjectID = \"xoR-7p-3qj\";",
+      "comment" : "Class = \"NSButtonCell\"; title = \"Launch LumaMos at Login\"; ObjectID = \"xoR-7p-3qj\";",
       "localizations" : {
         "cs" : {
           "stringUnit" : {
@@ -11037,102 +8129,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "開機啟動"
-          }
-        }
-      }
-    },
-    "yDf-dn-Mcz.title" : {
-      "comment" : "Class = \"NSButtonCell\"; title = \"Home Page\"; ObjectID = \"yDf-dn-Mcz\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Domovská stránka"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Homepage"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Αρχική Σελίδα"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Home Page"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Page d'accueil"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ホームページ"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "홈페이지"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Сайт"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "หน้าแรก"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ana Sayfa"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Домашня сторінка"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "主页"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "首頁"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "首頁"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "首頁"
           }
         }
       }
@@ -11233,121 +8229,97 @@
       }
     },
     "YHn-dn-A4n.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Mos\"; ObjectID = \"YHn-dn-A4n\";",
+      "comment" : "Class = \"NSTextFieldCell\"; title = \"LumaMos\"; ObjectID = \"YHn-dn-A4n\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mos"
+            "value" : "LumaMos"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mos"
+            "value" : "LumaMos"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mos"
+            "value" : "LumaMos"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Mos"
+            "value" : "LumaMos"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mos"
+            "value" : "LumaMos"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mos"
+            "value" : "LumaMos"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mos"
+            "value" : "LumaMos"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mos"
+            "value" : "LumaMos"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mos"
+            "value" : "LumaMos"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mos"
+            "value" : "LumaMos"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mos"
+            "value" : "LumaMos"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mos"
+            "value" : "LumaMos"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mos"
+            "value" : "LumaMos"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mos"
+            "value" : "LumaMos"
           }
         },
         "zh-Hant-TW" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mos"
-          }
-        }
-      }
-    },
-    "Yj9-j0-202.title" : {
-      "comment" : "Class = \"NSButtonCell\"; title = \"Check on app start\"; ObjectID = \"Yj9-j0-202\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kontrolovat při spuštění aplikace"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Check on app start"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ตรวจสอบเมื่อเปิดแอป"
+            "value" : "LumaMos"
           }
         }
       }
@@ -11444,198 +8416,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "加快在長頁面的捲動速度"
-          }
-        }
-      }
-    },
-    "ZJY-Yg-Qev.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Contributors\"; ObjectID = \"ZJY-Yg-Qev\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Přispěvatelé"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mitwirkende"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Συνεισφέροντες"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Contributors"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Contributeurs"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "コントリビューター"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "기여자들"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Авторы"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ผู้ร่วมพัฒนา"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Katkı Sağlayanlar"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Учасники"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "贡献者们"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "貢獻者名單"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "貢獻者名單"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "貢獻者名單"
-          }
-        }
-      }
-    },
-    "ZMc-lN-S4q.title" : {
-      "comment" : "Class = \"NSTextFieldCell\"; title = \"Simplified Chinese\"; ObjectID = \"ZMc-lN-S4q\";",
-      "extractionState" : "extracted_with_value",
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zjednodušená čínština"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vereinfachtes Chinesisch"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Απλοποιημένα Κινεζικά"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Simplified Chinese"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chinois simplifié"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "簡体中国語"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "중국어 간체"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Упрощенный китайский"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "จีนตัวย่อ"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Basitleştirilmiş Çince"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Спрощена китайська"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "简体中文"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "簡體中文"
-          }
-        },
-        "zh-Hant-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "簡體中文"
-          }
-        },
-        "zh-Hant-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "簡體中文"
           }
         }
       }

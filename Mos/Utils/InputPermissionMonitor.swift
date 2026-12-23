@@ -11,8 +11,8 @@ final class InputPermissionMonitor {
     private let probeInterval: TimeInterval
     private let sample: () -> Bool
     private let notificationCenter: NotificationCenter
-    private let scheduler = DispatchQueue(label: "com.caldis.Mos.permission-scheduler", qos: .userInitiated)
-    private let worker = DispatchQueue(label: "com.caldis.Mos.permission-probe", qos: .utility)
+    private let scheduler = DispatchQueue(label: "com.yaa668.lumamos.permission-scheduler", qos: .userInitiated)
+    private let worker = DispatchQueue(label: "com.yaa668.lumamos.permission-probe", qos: .utility)
     private var currentRun: Run?
     // Includes a Quartz call still returning from a previous session.
     private var checking = false
