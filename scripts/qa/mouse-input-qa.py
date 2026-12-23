@@ -20,7 +20,7 @@ from uuid import uuid4
 
 TEMP = Path("/tmp").resolve()
 DOMAIN = f"gui/{os.getuid()}"
-BUNDLE_ID = "com.caldis.Mos.debug"
+BUNDLE_ID = "com.yaa668.lumamos.debug"
 SESSION_PREFIX = "mos-mouse-qa-"
 
 
@@ -159,15 +159,15 @@ def start(timeout):
 
 
 def mos_instances():
-    return subprocess.run(["/usr/bin/pgrep", "-x", "Mos|Mos Debug"], capture_output=True, timeout=5).returncode == 0
+    return subprocess.run(["/usr/bin/pgrep", "-x", "Mos|Mos Debug|LumaMos|LumaMos Debug"], capture_output=True, timeout=5).returncode == 0
 
 
 def signed_test_binary(bundle):
     bundle = Path(bundle).resolve(strict=True)
     info = plistlib.loads((bundle / "Contents/Info.plist").read_bytes())
-    if info.get("CFBundleIdentifier") != BUNDLE_ID or info.get("CFBundleExecutable") != "Mos Debug":
-        raise ValueError(f"Expected a signed Mos Debug bundle with ID {BUNDLE_ID}")
-    executable = bundle / "Contents/MacOS/Mos Debug"
+    if info.get("CFBundleIdentifier") != BUNDLE_ID or info.get("CFBundleExecutable") != "LumaMos Debug":
+        raise ValueError(f"Expected a signed LumaMos Debug bundle with ID {BUNDLE_ID}")
+    executable = bundle / "Contents/MacOS/LumaMos Debug"
     subprocess.run(["/usr/bin/codesign", "--verify", "--strict", "--deep", bundle], check=True, timeout=15)
     return executable
 
@@ -228,7 +228,7 @@ def check(session, button, phases, page):
         if mos_instances():
             raise RuntimeError("Quit the unrelated Mos instance before testing the control case")
         if phases != "both":
-            raise RuntimeError("Load a Mos Debug build with the app command before expecting interception")
+            raise RuntimeError("Load a LumaMos Debug build with the app command before expecting interception")
     output = subprocess.check_output([session.path / "probe", session.token, str(button)], text=True, timeout=8)
     result = json.loads(output)
     expected = {"both": ["down", "up"], "up": ["up"], "none": []}[phases]
@@ -270,7 +270,7 @@ def main():
     commands = parser.add_subparsers(dest="command", required=True, metavar="{start,app,check,stop}")
     begin = commands.add_parser("start", help="start the local webpage and an independent watchdog")
     begin.add_argument("--timeout", default=420, type=int, choices=range(10, 1801), metavar="10..1800")
-    app = commands.add_parser("app", help="start or replace this session's signed Mos Debug")
+    app = commands.add_parser("app", help="start or replace this session's signed LumaMos Debug")
     app.add_argument("session")
     app.add_argument("bundle")
     app.add_argument("--bind", action="append", type=binding, default=[], metavar="BUTTON=ACTION")

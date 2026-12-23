@@ -368,7 +368,8 @@ final class WelcomeArtworkView: NSView {
         // Use the installed icon so the onboarding and Finder artwork stay in sync.
         brandIcon.frame = rootBounds
         brandIcon.contentsGravity = .resizeAspect
-        brandIcon.contents = NSApp.applicationIconImage.cgImage(forProposedRect: nil, context: nil, hints: nil)
+        let installedIcon: NSImage? = NSApp.applicationIconImage
+        brandIcon.contents = installedIcon?.cgImage(forProposedRect: nil, context: nil, hints: nil)
         vectorHostLayer.addSublayer(brandIcon)
     }
 

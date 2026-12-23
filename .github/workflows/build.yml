@@ -7,17 +7,30 @@ on:
 permissions:
   contents: read
 jobs:
+  source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Inspect source and parse Swift
+        run: |
+          python3 scripts/qa/offline.py
+          bash scripts/qa/lint-logi-boundary.sh
+          swiftc --version
+          find Mos MosTests MosOnboardingExtras -name '*.swift' -print0 | xargs -0 swiftc -frontend -parse
   validate:
-    runs-on: macos-15
+    runs-on: macos-latest
     timeout-minutes: 35
-    env:
-      DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
       - name: Xcode and offline checks
         run: |
+          xcode=$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)
+          export DEVELOPER_DIR="$xcode/Contents/Developer"
+          echo "DEVELOPER_DIR=$DEVELOPER_DIR" >> "$GITHUB_ENV"
           xcodebuild -version
           python3 scripts/qa/offline.py
           bash scripts/qa/lint-logi-boundary.sh
@@ -61,3 +74,29 @@ jobs:
           name: LumaMos-1.0.0
           path: dist/*
           if-no-files-found: error
+  publish:
+    needs: [source, validate]
+    if: github.ref == 'refs/heads/main' && github.repository == 'yaa668/LumaMos' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: LumaMos-1.0.0
+          path: dist
+      - name: Publish verified 1.0.0 assets only once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          (cd dist && sha256sum -c SHA256SUMS.txt)
+          if gh release view v1.0.0 >/dev/null 2>&1; then
+            echo 'Release exists. Keeping the original assets.'
+            exit 0
+          fi
+          test "$(gh api repos/$GITHUB_REPOSITORY/commits/main --jq .sha)" = "$GITHUB_SHA"
+          gh release create v1.0.0 --target "$GITHUB_SHA" --title '流光鼠标 LumaMos 1.0.0' --notes-file RELEASE.md dist/LumaMos-1.0.0.dmg dist/LumaMos.icns dist/LumaMos-1024.png dist/SHA256SUMS.txt

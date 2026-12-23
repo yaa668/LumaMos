@@ -74,13 +74,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "暂时无法访问输入事件，LumaMos 已暂停。"
+            "value": "暂时无法访问输入事件，流光鼠标 已暂停。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "暫時無法存取輸入事件，LumaMos 已暫停。"
+            "value": "暫時無法存取輸入事件，流光滑鼠 已暫停。"
           }
         },
         "zh-Hant-HK": {
@@ -7219,13 +7219,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "请为 LumaMos 开启辅助功能权限，然后重试。"
+            "value": "请为 流光鼠标 开启辅助功能权限，然后重试。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "請為 LumaMos 開啟輔助使用權限，再試一次。"
+            "value": "請為 流光滑鼠 開啟輔助使用權限，再試一次。"
           }
         },
         "zh-Hant-HK": {
@@ -17964,13 +17964,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "其他应用持续清除 LumaMos 的 HID++ 接管。通过 BLE 连接时,这通常由 Logi Options+ 抢占引发,且此控件没有安全的标准鼠标按键替代方案。请退出冲突应用,或优先通过 Bolt/Unifying 接收器连接设备以提高稳定性。"
+            "value": "其他应用持续清除 流光鼠标 的 HID++ 接管。通过 BLE 连接时,这通常由 Logi Options+ 抢占引发,且此控件没有安全的标准鼠标按键替代方案。请退出冲突应用,或优先通过 Bolt/Unifying 接收器连接设备以提高稳定性。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "其他應用程式持續清除 LumaMos 的 HID++ 接管。透過 BLE 連線時,這通常由 Logi Options+ 搶占引發,且此控制項沒有安全的標準滑鼠按鍵替代方案。請退出衝突應用程式,或優先透過 Bolt/Unifying 接收器連接裝置以提高穩定性。"
+            "value": "其他應用程式持續清除 流光滑鼠 的 HID++ 接管。透過 BLE 連線時,這通常由 Logi Options+ 搶占引發,且此控制項沒有安全的標準滑鼠按鍵替代方案。請退出衝突應用程式,或優先透過 Bolt/Unifying 接收器連接裝置以提高穩定性。"
           }
         },
         "zh-Hant-HK": {
@@ -18335,13 +18335,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ 的 BLE HID++ 接管正被其他应用清除。LumaMos 可将此绑定切换为系统鼠标按键；Bolt/Unifying 通常更稳定。"
+            "value": "%@ 的 BLE HID++ 接管正被其他应用清除。流光鼠标 可将此绑定切换为系统鼠标按键；Bolt/Unifying 通常更稳定。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ 的 BLE HID++ 接管正被其他應用程式清除。LumaMos 可將此綁定切換為系統滑鼠按鍵；Bolt/Unifying 通常更穩定。"
+            "value": "%@ 的 BLE HID++ 接管正被其他應用程式清除。流光滑鼠 可將此綁定切換為系統滑鼠按鍵；Bolt/Unifying 通常更穩定。"
           }
         },
         "zh-Hant-HK": {
@@ -18675,13 +18675,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "授权 LumaMos, 自定义滚动体验与鼠标按键"
+            "value": "授权 流光鼠标, 自定义滚动体验与鼠标按键"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "授權 LumaMos, 自訂捲動體驗與滑鼠按鈕"
+            "value": "授權 流光滑鼠, 自訂捲動體驗與滑鼠按鈕"
           }
         },
         "ja": {
@@ -18763,13 +18763,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "开始使用 LumaMos"
+            "value": "开始使用 流光鼠标"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "開始使用 LumaMos"
+            "value": "開始使用 流光滑鼠"
           }
         },
         "ja": {
@@ -19011,13 +19011,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "欢迎使用 LumaMos"
+            "value": "欢迎使用 流光鼠标"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "歡迎使用 LumaMos"
+            "value": "歡迎使用 流光滑鼠"
           }
         },
         "zh-Hant-HK": {
@@ -19575,13 +19575,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "macOS 需要此权限，以便 LumaMos 在本地优化滚动与鼠标按键。"
+            "value": "macOS 需要此权限，以便 流光鼠标 在本地优化滚动与鼠标按键。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "macOS 需要此權限，以便 LumaMos 在本機最佳化捲動與滑鼠按鍵。"
+            "value": "macOS 需要此權限，以便 流光滑鼠 在本機最佳化捲動與滑鼠按鍵。"
           }
         },
         "zh-Hant-HK": {
@@ -19669,13 +19669,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "权限已就绪，LumaMos 现已准备好优化滚动体验与鼠标按键。"
+            "value": "权限已就绪，流光鼠标 现已准备好优化滚动体验与鼠标按键。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "權限已就緒，LumaMos 現已準備好最佳化捲動體驗與滑鼠按鍵。"
+            "value": "權限已就緒，流光滑鼠 現已準備好最佳化捲動體驗與滑鼠按鍵。"
           }
         },
         "zh-Hant-HK": {

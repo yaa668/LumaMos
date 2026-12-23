@@ -205,9 +205,9 @@ def build(label, revision, directory, paths, options, curves=False):
             raise ValueError(f"Build failed. See {log_path}") from None
     if "-profile-generate" in log_path.read_text():
         raise ValueError(f"The benchmark build contains profiling instructions. See {log_path}")
-    products = sorted((derived / "Build/Products/Debug").glob("Mos*.app"))
+    products = sorted((derived / "Build/Products/Debug").glob("LumaMos*.app"))
     if len(products) != 1:
-        raise ValueError(f"Expected one Mos app in {derived}")
+        raise ValueError(f"Expected one LumaMos app in {derived}")
     with (products[0] / "Contents/Info.plist").open("rb") as plist:
         executable = plistlib.load(plist)["CFBundleExecutable"]
     binary = products[0] / "Contents/MacOS" / executable
