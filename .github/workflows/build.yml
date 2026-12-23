@@ -8,8 +8,10 @@ permissions:
   contents: read
 jobs:
   validate:
-    runs-on: macos-26
+    runs-on: macos-15
     timeout-minutes: 35
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
     steps:
       - uses: actions/checkout@v4
         with:
@@ -17,6 +19,7 @@ jobs:
       - name: Xcode and offline checks
         run: |
           xcodebuild -version
+          python3 scripts/qa/offline.py
           bash scripts/qa/lint-logi-boundary.sh
           plutil -lint Mos/Info.plist
           plutil -lint Mos.xcodeproj/project.pbxproj
@@ -34,3 +37,27 @@ jobs:
         with:
           name: test-log
           path: ${{ runner.temp }}/test.log
+      - name: Build Universal 2 release
+        if: success() || failure()
+        run: |
+          set -eo pipefail
+          xcodebuild -project Mos.xcodeproj -scheme Debug -configuration Release -destination 'generic/platform=macOS' -derivedDataPath "$RUNNER_TEMP/dd" CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= ONLY_ACTIVE_ARCH=NO ARCHS="arm64 x86_64" build > "$RUNNER_TEMP/build.log" 2>&1 || {
+            grep -E 'error:|failed' "$RUNNER_TEMP/build.log" | head -60 || true
+            tail -20 "$RUNNER_TEMP/build.log"
+            exit 1
+          }
+          tail -5 "$RUNNER_TEMP/build.log"
+          bash scripts/package.sh "$RUNNER_TEMP/dd"
+          bash scripts/qa/startup.sh "$RUNNER_TEMP/dd"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-log
+          path: |
+            ${{ runner.temp }}/build.log
+            ${{ runner.temp }}/start-*.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LumaMos-1.0.0
+          path: dist/*
+          if-no-files-found: error

@@ -38,3 +38,4 @@ bun.lockb
 
 # Mos Debug 本地签名覆盖 (见 Config/MosDebug.xcconfig)
 /Config/MosDebug.local.xcconfig
+/dist/
